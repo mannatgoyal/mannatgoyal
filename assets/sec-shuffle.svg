@@ -1,0 +1,22 @@
+<svg width="840" height="46" viewBox="0 0 840 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff9ebb" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ff9ebb" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c792ea" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#c792ea" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff9ebb"/>
+      <stop offset="50%" stop-color="#ff5c8a"/>
+      <stop offset="100%" stop-color="#c792ea"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="24" x2="290" y2="24" stroke="url(#lineL)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M306 18 L307.6 22.4 L312 24 L307.6 25.6 L306 30 L304.4 25.6 L300 24 L304.4 22.4 Z" fill="#ff9ebb"/>
+  <text x="420" y="29" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" letter-spacing="4" fill="url(#txt)">on shuffle</text>
+  <path d="M534 18 L535.6 22.4 L540 24 L535.6 25.6 L534 30 L532.4 25.6 L528 24 L532.4 22.4 Z" fill="#c792ea"/>
+  <line x1="550" y1="24" x2="820" y2="24" stroke="url(#lineR)" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
