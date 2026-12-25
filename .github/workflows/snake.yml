@@ -22,13 +22,13 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Pink Whimsy Snake SVGs (light + dark)
+      - name: Generate Strawberry-Espresso Snake SVGs (light + dark)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#ff5c8a&color_dots=#fff0f3,#ffd6e7,#ff9ebb,#c792ea,#ff5c8a
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#ff9ebb&color_dots=#3a2431,#5e324a,#9e4f78,#c792ea,#ff5c8a
+            dist/github-snake.svg?color_snake=#e86f8c&color_dots=#faf0ea,#f5d8de,#ff9ebb,#f5c16c,#e86f8c
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#f5c16c&color_dots=#3b2d30,#5e4348,#9e6372,#d3869b,#ff9ebb
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

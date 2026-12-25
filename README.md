@@ -1,7 +1,7 @@
 <!-- ─── HEADER BANNER ──────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:261820,34:c792ea,68:ff5c8a,100:ff9ebb&height=215&section=header&text=in%20my%20build%20era&fontSize=50&fontColor=fff0f3&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20embedded%20signals%2C%20ml%20%26amp%3B%20late-night%20tabs&descAlignY=58&descSize=16&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2123,35:d3869b,68:e86f8c,100:f5c16c&height=215&section=header&text=in%20my%20build%20era&fontSize=50&fontColor=fff3ed&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20double%20espresso%2C%20embedded%20signals%20%26amp%3B%20late-night%20tabs&descAlignY=58&descSize=16&animation=twinkling"
     alt="Header banner"
     width="100%"
   />
@@ -19,10 +19,10 @@
 
 <!-- ─── MINI STATUS BADGES ─────────────────────────────────────────────── -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mannatgoyal&label=VISITORS&color=ff5c8a&style=for-the-badge" alt="Visitors" />
-  <img src="https://img.shields.io/badge/BREW-DOUBLE%20ESPRESSO-c792ea?style=for-the-badge&labelColor=261820" alt="Double espresso" />
-  <img src="https://img.shields.io/badge/REVISIONS-13%2B-ff9ebb?style=for-the-badge&labelColor=261820" alt="Revisions" />
-  <img src="https://img.shields.io/badge/UPTIME-3AM-ffd166?style=for-the-badge&labelColor=261820" alt="Uptime" />
+  <img src="https://komarev.com/ghpvc/?username=mannatgoyal&label=VISITORS&color=e86f8c&style=for-the-badge" alt="Visitors" />
+  <img src="https://img.shields.io/badge/BREW-DOUBLE%20ESPRESSO-d3869b?style=for-the-badge&labelColor=2b2123" alt="Double espresso" />
+  <img src="https://img.shields.io/badge/REVISIONS-13%2B-ff9ebb?style=for-the-badge&labelColor=2b2123" alt="Revisions" />
+  <img src="https://img.shields.io/badge/UPTIME-3AM-f5c16c?style=for-the-badge&labelColor=2b2123" alt="Uptime" />
 </p>
 
 <br/>
@@ -58,13 +58,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STM32F446RE-ff5c8a?style=flat-square&logo=stmicroelectronics&logoColor=261820" alt="STM32F446RE" />
-  <img src="https://img.shields.io/badge/ESP32-ff9ebb?style=flat-square&logo=espressif&logoColor=261820" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Qiskit-c792ea?style=flat-square&logo=qiskit&logoColor=261820" alt="Qiskit" />
-  <img src="https://img.shields.io/badge/PennyLane-ffd166?style=flat-square&labelColor=261820" alt="PennyLane" />
-  <img src="https://img.shields.io/badge/BioBERT-f7c59f?style=flat-square&logo=huggingface&logoColor=261820" alt="BioBERT" />
-  <img src="https://img.shields.io/badge/XGBoost-b5e48c?style=flat-square&labelColor=261820" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/CAN%20%2F%20Telemetry-ff5c8a?style=flat-square&labelColor=261820" alt="Telemetry" />
+  <img src="https://img.shields.io/badge/STM32F446RE-e86f8c?style=flat-square&logo=stmicroelectronics&logoColor=2b2123" alt="STM32F446RE" />
+  <img src="https://img.shields.io/badge/ESP32-e88b5a?style=flat-square&logo=espressif&logoColor=2b2123" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Qiskit-d3869b?style=flat-square&logo=qiskit&logoColor=2b2123" alt="Qiskit" />
+  <img src="https://img.shields.io/badge/PennyLane-f5c16c?style=flat-square&labelColor=2b2123" alt="PennyLane" />
+  <img src="https://img.shields.io/badge/BioBERT-ff9ebb?style=flat-square&logo=huggingface&logoColor=2b2123" alt="BioBERT" />
+  <img src="https://img.shields.io/badge/XGBoost-b8bb26?style=flat-square&labelColor=2b2123" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/CAN%20%2F%20Telemetry-e86f8c?style=flat-square&labelColor=2b2123" alt="Telemetry" />
 </p>
 
 <br/>
@@ -80,9 +80,9 @@
       <h3 align="center">⚡ VoltQuant</h3>
       <p align="center">
         <i>Physics-guided hybrid quantum-classical ML for EV battery prognostics &amp; early collapse warning, signed with AES-128-CMAC.</i><br/><br/>
-        <img src="https://img.shields.io/badge/PyTorch-ff5c8a?style=flat-square&logo=pytorch&logoColor=261820" />
-        <img src="https://img.shields.io/badge/PennyLane-c792ea?style=flat-square&labelColor=261820" />
-        <img src="https://img.shields.io/badge/Recall-78.14%25-ffd166?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/PyTorch-e86f8c?style=flat-square&logo=pytorch&logoColor=2b2123" />
+        <img src="https://img.shields.io/badge/PennyLane-d3869b?style=flat-square&labelColor=2b2123" />
+        <img src="https://img.shields.io/badge/Recall-78.14%25-f5c16c?style=flat-square&labelColor=2b2123" />
         <br/><br/>
         <a href="https://github.com/Gunika19/voltquant.capstone"><b>open →</b></a>
       </p>
@@ -91,9 +91,9 @@
       <h3 align="center">🧬 AI_Biomed</h3>
       <p align="center">
         <i>Multimodal CKD risk stratification fusing BioBERT drug-label embeddings with clinical labs &amp; SHAP explainability.</i><br/><br/>
-        <img src="https://img.shields.io/badge/BioBERT-f7c59f?style=flat-square&labelColor=261820" />
-        <img src="https://img.shields.io/badge/XGBoost-b5e48c?style=flat-square&labelColor=261820" />
-        <img src="https://img.shields.io/badge/AUC-0.9982-ff5c8a?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/BioBERT-ff9ebb?style=flat-square&labelColor=2b2123" />
+        <img src="https://img.shields.io/badge/XGBoost-b8bb26?style=flat-square&labelColor=2b2123" />
+        <img src="https://img.shields.io/badge/AUC-0.9982-e88b5a?style=flat-square&labelColor=2b2123" />
         <br/><br/>
         <a href="https://github.com/mannatgoyal/AI_Biomed"><b>open →</b></a>
       </p>
@@ -104,9 +104,9 @@
       <h3 align="center">🏎️ Trust Strategy Motorsports</h3>
       <p align="center">
         <i>Telemetry-driven pit-wall strategy using game theory &amp; reinforcement learning — always checking the left mirror.</i><br/><br/>
-        <img src="https://img.shields.io/badge/Game%20Theory-ff9ebb?style=flat-square&labelColor=261820" />
-        <img src="https://img.shields.io/badge/RL-c792ea?style=flat-square&labelColor=261820" />
-        <img src="https://img.shields.io/badge/Telemetry-ffd166?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/Game%20Theory-ff9ebb?style=flat-square&labelColor=2b2123" />
+        <img src="https://img.shields.io/badge/RL-d3869b?style=flat-square&labelColor=2b2123" />
+        <img src="https://img.shields.io/badge/Telemetry-f5c16c?style=flat-square&labelColor=2b2123" />
         <br/><br/>
         <a href="https://github.com/mannatgoyal/trust-strategy-motorsports"><b>open →</b></a>
       </p>
@@ -115,9 +115,9 @@
       <h3 align="center">🛡️ Cyberattack Detection Agent</h3>
       <p align="center">
         <i>No bad packets allowed — RF/XGBoost intrusion detection paired with a DQN automated response agent.</i><br/><br/>
-        <img src="https://img.shields.io/badge/DQN-ff5c8a?style=flat-square&labelColor=261820" />
-        <img src="https://img.shields.io/badge/Scikit--Learn-f7c59f?style=flat-square&logo=scikitlearn&logoColor=261820" />
-        <img src="https://img.shields.io/badge/CyberSec-c792ea?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/DQN-e86f8c?style=flat-square&labelColor=2b2123" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-e88b5a?style=flat-square&logo=scikitlearn&logoColor=2b2123" />
+        <img src="https://img.shields.io/badge/CyberSec-d3869b?style=flat-square&labelColor=2b2123" />
         <br/><br/>
         <a href="https://github.com/mannatgoyal/cyberattack_detect"><b>open →</b></a>
       </p>
@@ -144,19 +144,19 @@
 <p align="center">
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api?username=mannatgoyal&show_icons=true&hide_border=true&bg_color=261820&title_color=ff9ebb&icon_color=c792ea&text_color=fff0f3&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=mannatgoyal&show_icons=true&hide_border=true&bg_color=2b2123&title_color=ff9ebb&icon_color=f5c16c&text_color=f7e6df&rank_icon=github"
     alt="GitHub Stats"
   />
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannatgoyal&layout=compact&hide_border=true&bg_color=261820&title_color=ff9ebb&text_color=fff0f3"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannatgoyal&layout=compact&hide_border=true&bg_color=2b2123&title_color=ff9ebb&text_color=f7e6df"
     alt="Top Languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=mannatgoyal&hide_border=true&background=261820&stroke=c792ea&ring=ff5c8a&fire=ffd166&currStreakLabel=ff9ebb&sideNums=fff0f3&currStreakNum=fff0f3&sideLabels=c792ea&dates=d4a5b5"
+    src="https://streak-stats.demolab.com/?user=mannatgoyal&hide_border=true&background=2b2123&stroke=d3869b&ring=ff9ebb&fire=e88b5a&currStreakLabel=f5c16c&sideNums=f7e6df&currStreakNum=fff3ed&sideLabels=d3869b&dates=b89e9a"
     alt="GitHub Streak"
   />
 </p>
@@ -185,7 +185,7 @@
 
 <p align="center">
   <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula"
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox"
     alt="Random quote"
   />
 </p>
@@ -209,16 +209,16 @@
 </p>
 
 <p align="center">
-  <a href="https://mannatgoyal.github.io/portfolio_mannat/"><img src="https://img.shields.io/badge/Portfolio-ff5c8a?style=for-the-badge&logo=googlechrome&logoColor=fff0f3" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mannat-goyal28"><img src="https://img.shields.io/badge/LinkedIn-c792ea?style=for-the-badge&logo=linkedin&logoColor=261820" alt="LinkedIn" /></a>
-  <a href="mailto:gmannat793@gmail.com"><img src="https://img.shields.io/badge/Email-ff9ebb?style=for-the-badge&logo=gmail&logoColor=261820" alt="Email" /></a>
-  <a href="https://github.com/mannatgoyal"><img src="https://img.shields.io/badge/GitHub-261820?style=for-the-badge&logo=github&logoColor=ff9ebb" alt="GitHub" /></a>
+  <a href="https://mannatgoyal.github.io/portfolio_mannat/"><img src="https://img.shields.io/badge/Portfolio-e86f8c?style=for-the-badge&logo=googlechrome&logoColor=fff3ed" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mannat-goyal28"><img src="https://img.shields.io/badge/LinkedIn-d3869b?style=for-the-badge&logo=linkedin&logoColor=2b2123" alt="LinkedIn" /></a>
+  <a href="mailto:gmannat793@gmail.com"><img src="https://img.shields.io/badge/Email-f5c16c?style=for-the-badge&logo=gmail&logoColor=2b2123" alt="Email" /></a>
+  <a href="https://github.com/mannatgoyal"><img src="https://img.shields.io/badge/GitHub-2b2123?style=for-the-badge&logo=github&logoColor=ff9ebb" alt="GitHub" /></a>
 </p>
 
 <!-- ─── FOOTER WAVE ────────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:c792ea,35:ff9ebb,70:ff5c8a,100:261820&height=115&section=footer&text=is%20the%20build%20green%3F%20i%20guess%20so%20%E2%99%A1&fontSize=18&fontColor=fff0f3&fontAlignY=68"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:f5c16c,34:ff9ebb,68:d3869b,100:2b2123&height=115&section=footer&text=is%20the%20build%20green%3F%20i%20guess%20so%20%E2%99%A1&fontSize=18&fontColor=fff3ed&fontAlignY=68"
     alt="Footer wave"
     width="100%"
   />
