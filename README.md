@@ -1,11 +1,11 @@
 <!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║  ☕🍂  MANNATGOYAL // WARM GRUVBOX CAFÉ × COZY TERMINAL             ║ -->
+<!-- ║  🎀☕  MANNATGOYAL // LOVER × GUTS × ESPRESSO × MULTIVERSE           ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
 
 <!-- ─── HEADER BANNER ──────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:282828,38:d79921,72:fe8019,100:d3869b&height=215&section=header&text=pull%20up%20a%20chair&fontSize=52&fontColor=fbf1c7&fontAlignY=37&desc=%40mannatgoyal%20%E2%9C%A6%20late-night%20chai%20%E2%80%A2%20ml%20tinkering%20%E2%80%A2%20hardware%20chaos&descAlignY=58&descSize=16&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:261820,34:c792ea,68:ff5c8a,100:ff9ebb&height=215&section=header&text=it%27s%20me%2C%20hi&fontSize=54&fontColor=fff0f3&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20espresso%2C%20midnight%20commits%20%26%20multiverse%20side%20quests&descAlignY=58&descSize=16&animation=twinkling"
     alt="Header banner"
     width="100%"
   />
@@ -15,44 +15,44 @@
 <p align="center">
   <a href="https://github.com/mannatgoyal">
     <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=2900&pause=950&color=FABD2F&center=true&vCenter=true&width=680&height=42&lines=%3E+brewing+chai_latte.exe...+%5Bready%5D;%3E+running+2+degrees+%26+47+open+tabs+on+pure+vibes;%3E+teaching+neural+nets+to+talk+to+real+hardware+%E2%98%95;%3E+welcome+to+my+cozy+corner+of+the+terminal"
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&duration=2900&pause=900&color=FF9EBB&center=true&vCenter=true&width=700&height=42&lines=%3E+working+late+%27cause+i%27m+a+coder+(that%27s+that+me+espresso);%3E+i+can+debug+this+all+day...+(mostly+at+3am+mid-doomscroll);%3E+living+through+my+eras%3A+ml%2C+stm32+%26+electric+racecars;%3E+just+how+fast+the+night+changes+after+%22one+quick+fix%22"
       alt="Typing SVG"
     />
   </a>
 </p>
 
-<!-- ─── CAFÉ STATUS BAR ─────────────────────────────────────────────────── -->
+<!-- ─── WHIMSY STATUS BAR ───────────────────────────────────────────────── -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mannatgoyal&label=REGULARS%20SEEN&color=fe8019&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/BREW-MASALA%20CHAI-d79921?style=for-the-badge&labelColor=282828" alt="Preferred brew" />
-  <img src="https://img.shields.io/badge/TABS%20OPEN-47%2B%20(send%20help)-b8bb26?style=for-the-badge&labelColor=282828" alt="Tabs open" />
-  <img src="https://img.shields.io/badge/MOOD-COZY%20CHAOS-d3869b?style=for-the-badge&labelColor=282828" alt="Mood" />
+  <img src="https://komarev.com/ghpvc/?username=mannatgoyal&label=MULTIVERSE%20VISITORS&color=ff5c8a&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/FUEL-THAT%27S%20ME%20ESPRESSO-c792ea?style=for-the-badge&labelColor=261820" alt="Espresso fuel" />
+  <img src="https://img.shields.io/badge/SCREEN%20TIME-CLASSIFIED-ff9ebb?style=for-the-badge&labelColor=261820" alt="Screen time" />
+  <img src="https://img.shields.io/badge/STATUS-DOOMSCROLLING-ffd166?style=for-the-badge&labelColor=261820" alt="Doomscrolling status" />
 </p>
 
 ---
 
-## `~$ cat cafe_menu.txt`
+## `~$ cat origin_story.txt`
 
 ```text
-        ( (
-         ) )
-      ........         mannatgoyal@gruvbox-cafe
-      |      |]        ──────────────────────────────────────────
-      \      /         Name    : Mannat Goyal
-       `----'          Quests  : B.E. CompE (TIET) + B.Sc. AI (IITG)
-     /\_____/\         Main    : ML × Embedded Systems × EV Racecars
-    /  o   o  \        Guild   : Team Fateh (Team Mgr & DAQ Eng.)
-   ( ==  ^  == )       Buffs   : +10 curiosity, +8 late-night focus
-    )         (        Debuffs : "one quick fix" -> 3am serial logs
-   (___________)       Easter  : Published poet in Carousels '24 ✨
+       /\___/\
+      ( o . o )        mannatgoyal@earth-616
+     >--<3--<          ─────────────────────────────────────────────
+     (  `~'  )         Name       : Mannat Goyal (Earth-616 variant)
+    /  u   u  \        Eras       : TIET CompE x IITG Data Sci & AI
+   (___________)       Avengers   : Team Fateh (Mgr & DAQ • TUFF)
+     [o]   ( )         Soundtrack : 1D • Taylor • Olivia • Sabrina
+    phone  chai        Superpower : ML x real hardware (love it 3000)
+                       Weakness   : "one last reel" -> 3:47am deja vu
+                       Vault      : Published poet (Carousels '24)
 ```
 
-> **Welcome in — the kettle's already on.**
-> I'm **Mannat**. I build things where **machine learning meets real physical hardware**: microcontrollers wired into Formula Student electric racecars, quantum-classical battery models, clinical NLP, and the occasional chaotic side quest. Grab a warm drink, pet the ASCII cat, and poke around the repos.
+> **Hi, I'm Mannat — welcome to my chaotic little corner of the multiverse.** 🎀
+>
+> By day, I wire up **STM32 telemetry boards** for Formula Student electric racecars and train **machine learning & quantum-classical models** that actually interact with the physical world. By night, I'm fighting `git` conflicts, listening to pop bangers on shuffle, swearing I'll close Instagram after *one more reel*, and losing badly.
 
 ---
 
-## `~$ ls ~/pantry`
+## `~$ ls ~/friendship_bracelets`
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -61,41 +61,41 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STM32F446RE-d79921?style=flat-square&logo=stmicroelectronics&logoColor=282828" alt="STM32F446RE" />
-  <img src="https://img.shields.io/badge/ESP32-fe8019?style=flat-square&logo=espressif&logoColor=282828" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Qiskit-d3869b?style=flat-square&logo=qiskit&logoColor=282828" alt="Qiskit" />
-  <img src="https://img.shields.io/badge/PennyLane-b8bb26?style=flat-square&labelColor=282828" alt="PennyLane" />
-  <img src="https://img.shields.io/badge/BioBERT-fabd2f?style=flat-square&logo=huggingface&logoColor=282828" alt="BioBERT" />
-  <img src="https://img.shields.io/badge/XGBoost-8ec07c?style=flat-square&labelColor=282828" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/CAN%20%2F%20Telemetry-fb4934?style=flat-square&labelColor=282828" alt="Telemetry" />
+  <img src="https://img.shields.io/badge/STM32F446RE-ff5c8a?style=flat-square&logo=stmicroelectronics&logoColor=261820" alt="STM32F446RE" />
+  <img src="https://img.shields.io/badge/ESP32-ff9ebb?style=flat-square&logo=espressif&logoColor=261820" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Qiskit-c792ea?style=flat-square&logo=qiskit&logoColor=261820" alt="Qiskit" />
+  <img src="https://img.shields.io/badge/PennyLane-ffd166?style=flat-square&labelColor=261820" alt="PennyLane" />
+  <img src="https://img.shields.io/badge/BioBERT-f7c59f?style=flat-square&logo=huggingface&logoColor=261820" alt="BioBERT" />
+  <img src="https://img.shields.io/badge/XGBoost-b5e48c?style=flat-square&labelColor=261820" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/CAN%20%2F%20Telemetry-ff5c8a?style=flat-square&labelColor=261820" alt="Telemetry" />
 </p>
 
 ---
 
-## `~$ cat ~/featured_brews.md`
+## `~$ cat ~/from_the_vault.md`
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">⚡ VoltQuant</h3>
       <p align="center">
-        <i>Physics-guided hybrid quantum-classical ML for EV battery prognostics &amp; collapse warnings, signed with AES-128-CMAC.</i><br/><br/>
-        <img src="https://img.shields.io/badge/PyTorch-fe8019?style=flat-square&logo=pytorch&logoColor=282828" />
-        <img src="https://img.shields.io/badge/PennyLane-b8bb26?style=flat-square&labelColor=282828" />
-        <img src="https://img.shields.io/badge/Recall-78.14%25-fabd2f?style=flat-square&labelColor=282828" />
+        <i>Proof that battery packs have a heart — physics-guided hybrid quantum-classical ML for EV prognostics &amp; collapse early warning, w/ AES-128-CMAC.</i><br/><br/>
+        <img src="https://img.shields.io/badge/PyTorch-ff5c8a?style=flat-square&logo=pytorch&logoColor=261820" />
+        <img src="https://img.shields.io/badge/PennyLane-c792ea?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/Recall-78.14%25-ffd166?style=flat-square&labelColor=261820" />
         <br/><br/>
-        <a href="https://github.com/Gunika19/voltquant.capstone"><b>[ Order Here ]</b></a>
+        <a href="https://github.com/Gunika19/voltquant.capstone"><b>[ Enter Multiverse ]</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🧬 AI_Biomed</h3>
       <p align="center">
-        <i>Multimodal CKD risk stratification fusing BioBERT drug-label embeddings with clinical labs &amp; SHAP explainability.</i><br/><br/>
-        <img src="https://img.shields.io/badge/BioBERT-fabd2f?style=flat-square&labelColor=282828" />
-        <img src="https://img.shields.io/badge/XGBoost-8ec07c?style=flat-square&labelColor=282828" />
-        <img src="https://img.shields.io/badge/AUC-0.9982-fb4934?style=flat-square&labelColor=282828" />
+        <i>Reading drug-label fine print like it's a lyric breakdown — BioBERT + clinical labs + SHAP explainability for CKD risk stratification.</i><br/><br/>
+        <img src="https://img.shields.io/badge/BioBERT-f7c59f?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/XGBoost-b5e48c?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/AUC-0.9982-ff5c8a?style=flat-square&labelColor=261820" />
         <br/><br/>
-        <a href="https://github.com/mannatgoyal/AI_Biomed"><b>[ Order Here ]</b></a>
+        <a href="https://github.com/mannatgoyal/AI_Biomed"><b>[ Enter Multiverse ]</b></a>
       </p>
     </td>
   </tr>
@@ -103,64 +103,64 @@
     <td width="50%" valign="top">
       <h3 align="center">🏎️ Trust Strategy Motorsports</h3>
       <p align="center">
-        <i>Game theory + reinforcement learning + telemetry analytics to simulate smarter pit-wall strategy calls.</i><br/><br/>
-        <img src="https://img.shields.io/badge/Game%20Theory-d79921?style=flat-square&labelColor=282828" />
-        <img src="https://img.shields.io/badge/RL-d3869b?style=flat-square&labelColor=282828" />
-        <img src="https://img.shields.io/badge/Telemetry-b8bb26?style=flat-square&labelColor=282828" />
+        <i>"On your left, pit wall." Game theory, reinforcement learning &amp; telemetry analytics to simulate smarter race-strategy calls.</i><br/><br/>
+        <img src="https://img.shields.io/badge/Game%20Theory-ff9ebb?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/RL-c792ea?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/Telemetry-ffd166?style=flat-square&labelColor=261820" />
         <br/><br/>
-        <a href="https://github.com/mannatgoyal/trust-strategy-motorsports"><b>[ Order Here ]</b></a>
+        <a href="https://github.com/mannatgoyal/trust-strategy-motorsports"><b>[ Enter Multiverse ]</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">🛡️ Cyberattack Detection Agent</h3>
       <p align="center">
-        <i>Detects network intrusions with RF/XGBoost and automates defensive counter-moves with a DQN agent.</i><br/><br/>
-        <img src="https://img.shields.io/badge/DQN-fb4934?style=flat-square&labelColor=282828" />
-        <img src="https://img.shields.io/badge/Scikit--Learn-fe8019?style=flat-square&logo=scikitlearn&logoColor=282828" />
-        <img src="https://img.shields.io/badge/CyberSec-8ec07c?style=flat-square&labelColor=282828" />
+        <i>Bad blood? Not on this network — detects intrusions with RF/XGBoost and automates defensive counter-moves via a DQN agent.</i><br/><br/>
+        <img src="https://img.shields.io/badge/DQN-ff5c8a?style=flat-square&labelColor=261820" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-f7c59f?style=flat-square&logo=scikitlearn&logoColor=261820" />
+        <img src="https://img.shields.io/badge/CyberSec-c792ea?style=flat-square&labelColor=261820" />
         <br/><br/>
-        <a href="https://github.com/mannatgoyal/cyberattack_detect"><b>[ Order Here ]</b></a>
+        <a href="https://github.com/mannatgoyal/cyberattack_detect"><b>[ Enter Multiverse ]</b></a>
       </p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>On the secret menu:
-    <a href="https://github.com/mannatgoyal/image-forensics"><b>Image Forensics</b></a> •
-    <a href="https://github.com/mannatgoyal/EvoQuant"><b>EvoQuant</b></a> •
-    <a href="https://github.com/mannatgoyal/Team-Fateh-Website-2026"><b>Team Fateh Web</b></a> •
+  <sub>Post-credits scenes:
+    <a href="https://github.com/mannatgoyal/image-forensics"><b>Image Forensics</b></a> ♡
+    <a href="https://github.com/mannatgoyal/EvoQuant"><b>EvoQuant</b></a> ♡
+    <a href="https://github.com/mannatgoyal/Team-Fateh-Website-2026"><b>Team Fateh Web</b></a> ♡
     <a href="https://github.com/mannatgoyal/SkillBridge"><b>SkillBridge</b></a>
   </sub>
 </p>
 
 ---
 
-## `~$ ./receipt --github-stats`
+## `~$ ./eras_wrapped`
 
 <p align="center">
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api?username=mannatgoyal&show_icons=true&hide_border=true&bg_color=282828&title_color=fabd2f&icon_color=fe8019&text_color=ebdbb2&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=mannatgoyal&show_icons=true&hide_border=true&bg_color=261820&title_color=ff9ebb&icon_color=c792ea&text_color=fff0f3&rank_icon=github"
     alt="Mannat's GitHub Stats"
   />
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannatgoyal&layout=compact&hide_border=true&bg_color=282828&title_color=fabd2f&text_color=ebdbb2"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannatgoyal&layout=compact&hide_border=true&bg_color=261820&title_color=ff9ebb&text_color=fff0f3"
     alt="Mannat's Top Languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=mannatgoyal&hide_border=true&background=282828&stroke=d79921&ring=fe8019&fire=fb4934&currStreakLabel=b8bb26&sideNums=ebdbb2&currStreakNum=fbf1c7&sideLabels=d3869b&dates=a89984"
+    src="https://streak-stats.demolab.com/?user=mannatgoyal&hide_border=true&background=261820&stroke=c792ea&ring=ff5c8a&fire=ffd166&currStreakLabel=ff9ebb&sideNums=fff0f3&currStreakNum=fff0f3&sideLabels=c792ea&dates=d4a5b5"
     alt="Mannat's GitHub Streak"
   />
 </p>
 
 ---
 
-## `~$ ./snake.exe`
+## `~$ ./snake --midnight-rain`
 
 <p align="center">
   <picture>
@@ -172,60 +172,64 @@
 
 ---
 
-## `~$ ./fortune --over-chai`
+## `~$ ./shuffling_the_algo`
 
 <p align="center">
   <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox"
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula"
     alt="Random Dev Quote"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://readme-jokes-rouge.vercel.app/api?theme=gruvbox&hideBorder=true"
+    src="https://readme-jokes-rouge.vercel.app/api?theme=dracula&hideBorder=true"
     alt="Random Dev Joke"
   />
 </p>
 
-<!-- ─── SECRET EASTER EGG ──────────────────────────────────────────────── -->
+<!-- ─── POST-CREDITS EASTER EGG ────────────────────────────────────────── -->
 <details>
-  <summary><b>☕ <code>&gt; sudo cat secret_recipe.txt</code> (tap on the mug)</b></summary>
+  <summary><b>🎀 <code>&gt; sudo cat post_credits_scene.txt</code> (don't leave the theater yet!)</b></summary>
   <br/>
 
   ```text
-  🍂 ACHIEVEMENT UNLOCKED: "Regular at the Corner Table"
-  ────────────────────────────────────────────────────────
-  Back-Room Notes:
-    • TUFF 17 → Team Fateh's first EV (ESP32 DAQ)
-    • TUFF 18 → STM32F446RE DAQ • SUPRA SAE 2025 P3 EV
-    • TUFF 19 → Steeping now... Molicel P50B ⚡
-    • Off-Hours Lore → Published poet (Carousels '24)
+  * * *   POST-CREDITS SCENE UNLOCKED   * * *
+  ────────────────────────────────────────────────────────────
+  "Mannat will return in: TUFF 19 & The Multiverse of Deadlines"
 
-  House Special: +1 Warm Chai ☕  |  +1 Cinnamon Roll 🥐
-  (zero segfaults guaranteed while drink stays warm)
+  Unlisted Lore:
+    • Team Fateh EV Era  : TUFF 17 (ESP32) -> TUFF 18 (STM32,
+                           SUPRA '25 P3 EV) -> TUFF 19 (P50B!)
+    • Midnight Memories  : serial logs, iced espresso & 1D
+    • GUTS Check         : god it's brutal out here (CAN bugs)
+    • Certified Vault    : poetry published in Carousels '24
+    • Doomscroll Warning : you reached the bottom of the README.
+                           please drink water & close 3 tabs <3
+
+  Rewards: +1 iced espresso  |  +1 friendship bracelet  |  +3000 XP
   ```
 
   <p align="center">
-    <i>Refresh the page for a fresh quote &amp; joke. Thanks for hanging out!</i>
+    <i>Refresh for a brand-new quote &amp; joke. Is it that sweet? I guess so.</i>
   </p>
 </details>
 
 ---
 
-## `~$ ping --me`
+## `~$ send_a_raven --or-email`
 
 <p align="center">
-  <a href="https://mannatgoyal.github.io/portfolio_mannat/"><img src="https://img.shields.io/badge/Portfolio-d79921?style=for-the-badge&logo=googlechrome&logoColor=282828" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mannat-goyal28"><img src="https://img.shields.io/badge/LinkedIn-8ec07c?style=for-the-badge&logo=linkedin&logoColor=282828" alt="LinkedIn" /></a>
-  <a href="mailto:gmannat793@gmail.com"><img src="https://img.shields.io/badge/Email-fe8019?style=for-the-badge&logo=gmail&logoColor=282828" alt="Email" /></a>
-  <a href="https://github.com/mannatgoyal"><img src="https://img.shields.io/badge/GitHub-282828?style=for-the-badge&logo=github&logoColor=ebdbb2" alt="GitHub" /></a>
+  <a href="https://mannatgoyal.github.io/portfolio_mannat/"><img src="https://img.shields.io/badge/Portfolio-ff5c8a?style=for-the-badge&logo=googlechrome&logoColor=fff0f3" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mannat-goyal28"><img src="https://img.shields.io/badge/LinkedIn-c792ea?style=for-the-badge&logo=linkedin&logoColor=261820" alt="LinkedIn" /></a>
+  <a href="mailto:gmannat793@gmail.com"><img src="https://img.shields.io/badge/Email-ff9ebb?style=for-the-badge&logo=gmail&logoColor=261820" alt="Email" /></a>
+  <a href="https://github.com/mannatgoyal"><img src="https://img.shields.io/badge/GitHub-261820?style=for-the-badge&logo=github&logoColor=ff9ebb" alt="GitHub" /></a>
 </p>
 
 <!-- ─── FOOTER WAVE ────────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:b8bb26,35:d79921,70:fe8019,100:282828&height=115&section=footer&text=come%20back%20anytime%20%E2%80%94%20the%20kettle%20is%20always%20on%20%E2%98%95&fontSize=18&fontColor=fbf1c7&fontAlignY=68"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:c792ea,35:ff9ebb,70:ff5c8a,100:261820&height=115&section=footer&text=love%20you%203000%20%E2%80%94%20now%20go%20drink%20water%20%E2%99%A1&fontSize=18&fontColor=fff0f3&fontAlignY=68"
     alt="Footer wave"
     width="100%"
   />
