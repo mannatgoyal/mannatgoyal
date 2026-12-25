@@ -1,7 +1,7 @@
 <!-- ─── HEADER BANNER ──────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:261820,34:c792ea,68:ff5c8a,100:ff9ebb&height=215&section=header&text=it%27s%20me%2C%20hi&fontSize=54&fontColor=fff0f3&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20espresso%2C%20midnight%20commits%20%26amp%3B%20multiverse%20side%20quests&descAlignY=58&descSize=16&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:261820,34:c792ea,68:ff5c8a,100:ff9ebb&height=215&section=header&text=in%20my%20build%20era&fontSize=50&fontColor=fff0f3&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20embedded%20signals%2C%20ml%20%26amp%3B%20late-night%20tabs&descAlignY=58&descSize=16&animation=twinkling"
     alt="Header banner"
     width="100%"
   />
@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/mannatgoyal">
     <img
-      src="https://readme-typing-svg.demolab.com/?font=Georgia&weight=500&size=19&duration=3000&pause=1000&color=FF9EBB&center=true&vCenter=true&width=640&height=40&lines=working+late+%27cause+i%27m+a+coder;i+can+do+this+all+day;just+how+fast+the+night+changes;still+scrolling"
+      src="https://readme-typing-svg.demolab.com/?font=Georgia&weight=500&size=19&duration=3100&pause=1000&color=FF9EBB&center=true&vCenter=true&width=660&height=40&lines=working+late+%27cause+my+pipeline%27s+still+training;i+can+debug+this+CAN+bus+all+day;just+how+fast+the+loss+curve+changes;one+more+scroll+before+i+push+to+main"
       alt="Typing line"
     />
   </a>
@@ -20,9 +20,9 @@
 <!-- ─── MINI STATUS BADGES ─────────────────────────────────────────────── -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mannatgoyal&label=VISITORS&color=ff5c8a&style=for-the-badge" alt="Visitors" />
-  <img src="https://img.shields.io/badge/ON-ESPRESSO-c792ea?style=for-the-badge&labelColor=261820" alt="On espresso" />
-  <img src="https://img.shields.io/badge/SCREEN%20TIME-CLASSIFIED-ff9ebb?style=for-the-badge&labelColor=261820" alt="Screen time" />
-  <img src="https://img.shields.io/badge/MOOD-BRUTAL%20OUT%20HERE-ffd166?style=for-the-badge&labelColor=261820" alt="Mood" />
+  <img src="https://img.shields.io/badge/BREW-DOUBLE%20ESPRESSO-c792ea?style=for-the-badge&labelColor=261820" alt="Double espresso" />
+  <img src="https://img.shields.io/badge/REVISIONS-13%2B-ff9ebb?style=for-the-badge&labelColor=261820" alt="Revisions" />
+  <img src="https://img.shields.io/badge/UPTIME-3AM-ffd166?style=for-the-badge&labelColor=261820" alt="Uptime" />
 </p>
 
 <br/>
@@ -32,19 +32,16 @@
   <img src="./assets/sec-about.svg" alt="about" width="100%" />
 </p>
 
-```text
-                            ╱|-`♡´-
-                       ̤̮   (˚ˎ 。7  ִ ࣪𖤐
-                           |、˜〵          
-                          じしˍ,)ノ♡
-```
+<p align="center">
+  <img src="./assets/kitty.svg" alt="kitty" width="260" />
+</p>
 
 <p align="center">
-  <b>Mannat Goyal</b> · <sub>Earth-616</sub><br/><br/>
+  <b>Mannat Goyal</b> · <sub>v2027.0</sub><br/><br/>
   B.E. Computer Engineering @ <b>Thapar Institute</b> &nbsp;♡&nbsp; B.Sc. (Hons.) Data Science &amp; AI @ <b>IIT Guwahati</b><br/>
   Team Manager &amp; DAQ Engineer @ <b>Team Fateh</b> — <sub>TUFF 17 · 18 · 19</sub><br/><br/>
-  <i>Building where machine learning meets real hardware — i love it 3000.</i><br/>
-  <sub>from the vault · published in <i>Carousels Anthology</i> (2024)</sub>
+  <i>Training models to talk to real hardware — signal to noise, 3000.</i><br/>
+  <sub>side branch · published in <i>Carousels Anthology</i> (2024)</sub>
 </p>
 
 <br/>
@@ -106,7 +103,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🏎️ Trust Strategy Motorsports</h3>
       <p align="center">
-        <i>On your left, pit wall. Game theory, reinforcement learning &amp; telemetry analytics for smarter race strategy.</i><br/><br/>
+        <i>Telemetry-driven pit-wall strategy using game theory &amp; reinforcement learning — always checking the left mirror.</i><br/><br/>
         <img src="https://img.shields.io/badge/Game%20Theory-ff9ebb?style=flat-square&labelColor=261820" />
         <img src="https://img.shields.io/badge/RL-c792ea?style=flat-square&labelColor=261820" />
         <img src="https://img.shields.io/badge/Telemetry-ffd166?style=flat-square&labelColor=261820" />
@@ -117,7 +114,7 @@
     <td width="50%" valign="top">
       <h3 align="center">🛡️ Cyberattack Detection Agent</h3>
       <p align="center">
-        <i>Bad blood stays out — RF/XGBoost intrusion detection paired with a DQN automated response agent.</i><br/><br/>
+        <i>No bad packets allowed — RF/XGBoost intrusion detection paired with a DQN automated response agent.</i><br/><br/>
         <img src="https://img.shields.io/badge/DQN-ff5c8a?style=flat-square&labelColor=261820" />
         <img src="https://img.shields.io/badge/Scikit--Learn-f7c59f?style=flat-square&logo=scikitlearn&logoColor=261820" />
         <img src="https://img.shields.io/badge/CyberSec-c792ea?style=flat-square&labelColor=261820" />
@@ -202,12 +199,11 @@
 
 <div align="center">
   <details>
-    <summary><sub>stay after the credits ♡</sub></summary>
+    <summary><sub>post-credits log ♡</sub></summary>
     <br/>
     <p align="center">
-      <i>Mannat will return in:</i><br/>
-      <b>TUFF 19 &amp; The Multiverse of Deadlines</b><br/><br/>
-      <sub>also, go drink water.</sub>
+      <code>status:</code> returning in <b>TUFF 19</b> &amp; the next deadline<br/>
+      <sub>reminder: close a few tabs and hydrate.</sub>
     </p>
   </details>
 </div>
@@ -229,7 +225,7 @@
 <!-- ─── FOOTER WAVE ────────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:c792ea,35:ff9ebb,70:ff5c8a,100:261820&height=115&section=footer&text=is%20it%20that%20sweet%3F%20i%20guess%20so%20%E2%99%A1&fontSize=18&fontColor=fff0f3&fontAlignY=68"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:c792ea,35:ff9ebb,70:ff5c8a,100:261820&height=115&section=footer&text=is%20the%20build%20green%3F%20i%20guess%20so%20%E2%99%A1&fontSize=18&fontColor=fff0f3&fontAlignY=68"
     alt="Footer wave"
     width="100%"
   />
