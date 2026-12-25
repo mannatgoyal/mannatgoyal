@@ -190,13 +190,6 @@
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://readme-jokes.vercel.app/api?theme=dracula&hideBorder=true"
-    alt="Random dev joke"
-  />
-</p>
-
 <div align="center">
   <details>
     <summary><sub>post-credits log ♡</sub></summary>
