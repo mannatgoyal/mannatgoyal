@@ -5,7 +5,7 @@
 <!-- ─── HEADER BANNER ──────────────────────────────────────────────────── -->
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:261820,34:c792ea,68:ff5c8a,100:ff9ebb&height=215&section=header&text=it%27s%20me%2C%20hi&fontSize=54&fontColor=fff0f3&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20espresso%2C%20midnight%20commits%20%26%20multiverse%20side%20quests&descAlignY=58&descSize=16&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:261820,34:c792ea,68:ff5c8a,100:ff9ebb&height=215&section=header&text=it%27s%20me%2C%20hi&fontSize=54&fontColor=fff0f3&fontAlignY=37&desc=%40mannatgoyal%20%E2%99%A1%20espresso%2C%20midnight%20commits%20%26amp%3B%20multiverse%20side%20quests&descAlignY=58&descSize=16&animation=twinkling"
     alt="Header banner"
     width="100%"
   />
