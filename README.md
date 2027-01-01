@@ -143,13 +143,14 @@
 
 <p align="center">
   <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api?username=mannatgoyal&show_icons=true&hide_border=true&bg_color=2b2123&title_color=ff9ebb&icon_color=f5c16c&text_color=f7e6df&rank_icon=github"
+    height="176"
+    src="https://raw.githubusercontent.com/mannatgoyal/mannatgoyal/output/stats.svg"
     alt="GitHub Stats"
   />
+  &nbsp;
   <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannatgoyal&layout=compact&hide_border=true&bg_color=2b2123&title_color=ff9ebb&text_color=f7e6df"
+    height="176"
+    src="https://raw.githubusercontent.com/mannatgoyal/mannatgoyal/output/top-langs.svg"
     alt="Top Languages"
   />
 </p>
