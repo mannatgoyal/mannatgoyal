@@ -1,0 +1,20 @@
+<svg width="344" height="176" viewBox="0 0 344 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="24" y="48" width="296" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 16px; fill: #ff9ebb; letter-spacing: 0.6px; }
+    .lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #f7e6df; font-weight: 500; }
+    .pct { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; fill: #c7afb2; }
+  </style>
+  <rect x="0.75" y="0.75" width="342.5" height="174.5" rx="12" fill="#2b2123" stroke="#4a3539" stroke-width="1.2"/>
+  <text x="24" y="31" class="title">top languages</text>
+  <path d="M312 22 L313.5 26 L317.5 27.5 L313.5 29 L312 33 L310.5 29 L306.5 27.5 L310.5 26 Z" fill="#d3869b" opacity="0.85"/>
+  <rect x="24" y="48" width="296" height="10" rx="5" fill="#3b2d30"/>
+  <g clip-path="url(#barClip)">
+    <rect x="24.00" y="48" width="134.20" height="10" fill="#ff9ebb"/><rect x="158.20" y="48" width="107.50" height="10" fill="#f5c16c"/><rect x="265.70" y="48" width="49.67" height="10" fill="#d3869b"/><rect x="315.37" y="48" width="2.11" height="10" fill="#e88b5a"/><rect x="317.48" y="48" width="1.74" height="10" fill="#b8bb26"/><rect x="319.22" y="48" width="0.78" height="10" fill="#e86f8c"/>
+  </g>
+  <circle cx="29" cy="82" r="4.5" fill="#ff9ebb"/><text x="39" y="86" class="lbl">TypeScript</text><text x="162" y="86" text-anchor="end" class="pct">45.3%</text><circle cx="183" cy="82" r="4.5" fill="#f5c16c"/><text x="193" y="86" class="lbl">Python</text><text x="316" y="86" text-anchor="end" class="pct">36.3%</text><circle cx="29" cy="110" r="4.5" fill="#d3869b"/><text x="39" y="114" class="lbl">JavaScript</text><text x="162" y="114" text-anchor="end" class="pct">16.8%</text><circle cx="183" cy="110" r="4.5" fill="#e88b5a"/><text x="193" y="114" class="lbl">GLSL</text><text x="316" y="114" text-anchor="end" class="pct">0.7%</text><circle cx="29" cy="138" r="4.5" fill="#b8bb26"/><text x="39" y="142" class="lbl">CSS</text><text x="162" y="142" text-anchor="end" class="pct">0.6%</text><circle cx="183" cy="138" r="4.5" fill="#e86f8c"/><text x="193" y="142" class="lbl">Jupyter</text><text x="316" y="142" text-anchor="end" class="pct">0.3%</text>
+</svg>
